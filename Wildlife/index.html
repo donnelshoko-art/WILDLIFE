@@ -1,0 +1,921 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Experience the majesty of African wildlife. Discover how animals survive, migrate, and thrive across breathtaking landscapes.">
+  <title>Wild Earth - Wildlife Conservation & Safari Experiences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Wild Earth Home">
+        <img src="Logo/85427724178307618.jpg" alt="Wild Earth Logo" class="logo-img">
+        <span>Wild Earth</span>
+      </a>
+      <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="explore.html" class="nav-link">Explore</a>
+        <a href="#wildlife" class="nav-link">Wildlife</a>
+        <a href="#animals" class="nav-link">Animals</a>
+        <a href="#safari" class="nav-link">Safari</a>
+        <a href="#conservation" class="nav-link">Conservation</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+    <nav class="mobile-nav">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="explore.html" class="mobile-link">Explore</a>
+      <a href="#wildlife" class="mobile-link">Wildlife</a>
+      <a href="#animals" class="mobile-link">Animals</a>
+      <a href="#safari" class="mobile-link">Safari</a>
+      <a href="#conservation" class="mobile-link">Conservation</a>
+      <a href="#gallery" class="mobile-link">Gallery</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home" aria-label="Hero">
+    <div class="hero-bg">
+      <div class="hero-image" role="img" aria-label="African savannah landscape at golden hour"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal">
+      <p class="hero-subtitle">Africa's Premier Wildlife Experience</p>
+      <h1 class="hero-title">Experience Wildlife<br>Like Never Before</h1>
+      <p class="hero-desc">Discover how animals survive, interact, migrate, and thrive across Africa's most breathtaking landscapes.</p>
+      <div class="hero-buttons">
+        <a href="#wildlife" class="btn btn-primary">
+          <span>Explore Wildlife</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#safari" class="btn btn-outline">Book a Safari</a>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll to Explore</span>
+    </div>
+  </section>
+
+  <!-- Wildlife Highlights -->
+  <section class="section wildlife-section" id="wildlife" aria-label="Wildlife Highlights">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Discover the Wild</p>
+        <h2 class="section-title">Wildlife Highlights</h2>
+        <p class="section-desc">Encounter the magnificent creatures that roam Africa's diverse ecosystems, each uniquely adapted to survive and thrive.</p>
+      </div>
+      <div class="wildlife-grid">
+
+        <article class="wildlife-card reveal" data-delay="0">
+          <div class="wildlife-card-img">
+            <img src="images/lion.jpg" alt="Male lion with golden mane in the African savannah" loading="lazy">
+          </div>
+          <div class="wildlife-card-body">
+            <h3>African Lion</h3>
+            <p>The apex predator of the savannah, lions are the most social of all big cats, living in groups called prides.</p>
+            <a href="#animals" class="card-link">Learn More <span>&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="wildlife-card reveal" data-delay="100">
+          <div class="wildlife-card-img">
+            <img src="images/elephant.jpg" alt="African elephant walking through grasslands" loading="lazy">
+          </div>
+          <div class="wildlife-card-body">
+            <h3>African Elephant</h3>
+            <p>The largest land animal on Earth, elephants are known for their intelligence, memory, and deep family bonds.</p>
+            <a href="#animals" class="card-link">Learn More <span>&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="wildlife-card reveal" data-delay="200">
+          <div class="wildlife-card-img">
+            <img src="images/leopard.jpg" alt="Leopard resting on a tree branch" loading="lazy">
+          </div>
+          <div class="wildlife-card-body">
+            <h3>Leopard</h3>
+            <p>Masters of stealth, leopards are solitary and elusive, renowned for their climbing ability and adaptability.</p>
+            <a href="#animals" class="card-link">Learn More <span>&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="wildlife-card reveal" data-delay="300">
+          <div class="wildlife-card-img">
+            <img src="images/rhino.jpg" alt="White rhinoceros in natural habitat" loading="lazy">
+          </div>
+          <div class="wildlife-card-body">
+            <h3>Rhinoceros</h3>
+            <p>Ancient giants of the grasslands, rhinos face critical conservation challenges requiring urgent protection.</p>
+            <a href="#animals" class="card-link">Learn More <span>&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="wildlife-card reveal" data-delay="400">
+          <div class="wildlife-card-img">
+            <img src="images/Moo___.jpg" alt="Cape buffalo in the African wilderness" loading="lazy">
+          </div>
+          <div class="wildlife-card-body">
+            <h3>Cape Buffalo</h3>
+            <p>Known as the "Black Death," buffalo are formidable and unpredictable, forming massive herds for protection.</p>
+            <a href="#animals" class="card-link">Learn More <span>&rarr;</span></a>
+          </div>
+        </article> 
+
+        <article class="wildlife-card reveal" data-delay="500">
+          <div class="wildlife-card-img">
+            <img src="images/CAPTURE THE NATURE.jpg" alt="Giraffes against African sunset" loading="lazy">
+          </div>
+          <div class="wildlife-card-body">
+            <h3>Giraffe</h3>
+            <p>The tallest living animal, giraffes use their remarkable height to browse treetop foliage unreachable by others.</p>
+            <a href="#animals" class="card-link">Learn More <span>&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="wildlife-card reveal" data-delay="600">
+          <div class="wildlife-card-img">
+            <img src="images/wildebeest.jpg" alt="Wildebeest herd during the Great Migration" loading="lazy">
+          </div>
+          <div class="wildlife-card-body">
+            <h3>Wildebeest</h3>
+            <p>Famous for the Great Migration, wildebeest travel in massive herds across the Serengeti in search of fresh grazing.</p>
+            <a href="#animals" class="card-link">Learn More <span>&rarr;</span></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Animal Behaviour Section -->
+  <section class="section behaviour-section" id="animals" aria-label="Animal Behaviour">
+    <div class="container">
+      <div class="behaviour-grid">
+        <div class="behaviour-image reveal" data-animation="fade-right">
+          <img src="images/lion.jpg" alt="Majestic lion on the African savanna" loading="lazy">
+          <div class="behaviour-image-accent"></div>
+        </div>
+        <div class="behaviour-content reveal" data-animation="fade-left">
+          <p class="section-tag">Know the Wild</p>
+          <h2 class="section-title">Understanding Animal Behaviour</h2>
+          <p class="behaviour-intro">Every creature in the wild operates with purpose. Understanding their behaviour unlocks the secret rhythms of nature and reveals the intricate balance of life on the African continent.</p>
+          <div class="behaviour-features">
+            <div class="behaviour-item">
+              <div class="behaviour-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+              </div>
+              <div>
+                <h4>Hunting & Predation</h4>
+                <p>Predators employ sophisticated strategies including coordinated group hunts, ambush tactics, and endurance pursuit.</p>
+              </div>
+            </div>
+            <div class="behaviour-item">
+              <div class="behaviour-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <div>
+                <h4>Migration Patterns</h4>
+                <p>Millions traverse vast distances following ancient routes shaped by seasons, water, and instinct.</p>
+              </div>
+            </div>
+            <div class="behaviour-item">
+              <div class="behaviour-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+              <div>
+                <h4>Parenting & Growth</h4>
+                <p>From nurturing calves to teaching cubs to hunt, parental care ensures species survival across generations.</p>
+              </div>
+            </div>
+            <div class="behaviour-item">
+              <div class="behaviour-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div>
+                <h4>Social Interactions</h4>
+                <p>Complex hierarchies, alliances, and communication networks define life within herds and prides.</p>
+              </div>
+            </div>
+            <div class="behaviour-item">
+              <div class="behaviour-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </div>
+              <div>
+                <h4>Communication</h4>
+                <p>Roars, infrasound, chemical signals, and body language weave an invisible web of information.</p>
+              </div>
+            </div>
+            <div class="behaviour-item">
+              <div class="behaviour-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h4>Survival Strategies</h4>
+                <p>Camouflage, mimicry, venom, speed, and cooperation represent nature's toolkit for survival.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ecosystems Section -->
+  <section class="section ecosystems-section" id="ecosystems" aria-label="African Ecosystems">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Explore Habitats</p>
+        <h2 class="section-title">African Ecosystems</h2>
+        <p class="section-desc">From sun-drenched savannahs to misty mountain forests, Africa harbours some of the most biodiverse ecosystems on the planet.</p>
+      </div>
+      <div class="ecosystems-grid">
+
+        <article class="ecosystem-card reveal" data-delay="0" data-animation="zoom-in">
+          <div class="ecosystem-card-bg">
+            <img src="images/CAPTURE THE NATURE.jpg" alt="African savannah landscape" loading="lazy">
+          </div>
+          <div class="ecosystem-card-overlay"></div>
+          <div class="ecosystem-card-content">
+            <div class="ecosystem-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            </div>
+            <h3>Savannah</h3>
+            <p>Vast golden plains stretching to the horizon, home to the greatest concentration of wildlife on Earth. The savannah is the quintessential African landscape.</p>
+          </div>
+        </article>
+
+        <article class="ecosystem-card reveal" data-delay="100">
+          <div class="ecosystem-card-bg">
+            <img src="images/forest.jpg" alt="Dense African forest canopy" loading="lazy">
+          </div>
+          <div class="ecosystem-card-overlay"></div>
+          <div class="ecosystem-card-content">
+            <div class="ecosystem-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 14V2M9 14V2M12 22V14M5 18l7-4 7 4"/></svg>
+            </div>
+            <h3>Forest</h3>
+            <p>Ancient rainforests sheltering gorillas, forest elephants, and thousands of endemic species found nowhere else on the planet.</p>
+          </div>
+        </article>
+
+        <article class="ecosystem-card reveal" data-delay="200">
+          <div class="ecosystem-card-bg">
+            <img src="images/wetlands.jpg" alt="African wetlands at dawn" loading="lazy">
+          </div>
+          <div class="ecosystem-card-overlay"></div>
+          <div class="ecosystem-card-content">
+            <div class="ecosystem-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 15c6.667-6 13.333 0 20-6"/><path d="M2 19c6.667-6 13.333 0 20-6"/><circle cx="8" cy="6" r="1" fill="currentColor"/></svg>
+            </div>
+            <h3>Wetlands</h3>
+            <p>Life-giving waterways and floodplains that sustain hippos, crocodiles, and spectacular congregations of migratory birds.</p>
+          </div>
+        </article>
+
+        <article class="ecosystem-card reveal" data-delay="300">
+          <div class="ecosystem-card-bg">
+            <img src="images/desert.jpg" alt="African desert dunes at sunset" loading="lazy">
+          </div>
+          <div class="ecosystem-card-overlay"></div>
+          <div class="ecosystem-card-content">
+            <div class="ecosystem-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 20l10-16 10 16H2z"/><line x1="12" y1="10" x2="12" y2="14"/></svg>
+            </div>
+            <h3>Desert</h3>
+            <p>Harsh yet beautiful, Africa's deserts harbour remarkable survivors like desert-adapted elephants, oryx, and fennec foxes.</p>
+          </div>
+        </article>
+
+        <article class="ecosystem-card reveal" data-delay="400">
+          <div class="ecosystem-card-bg">
+            <img src="images/mountains.jpg" alt="Misty mountain peaks in Africa" loading="lazy">
+          </div>
+          <div class="ecosystem-card-overlay"></div>
+          <div class="ecosystem-card-content">
+            <div class="ecosystem-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3l4 8 5-5 4 14H3L8 3z"/></svg>
+            </div>
+            <h3>Mountains</h3>
+            <p>Cloud-wrapped peaks sheltering mountain gorillas, colobus monkeys, and unique alpine flora above the treeline.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Wildlife Gallery -->
+  <section class="section gallery-section" id="gallery" aria-label="Wildlife Gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Visual Journey</p>
+        <h2 class="section-title">Wildlife Gallery</h2>
+        <p class="section-desc">A curated collection of moments captured in the wild, showcasing the raw beauty and power of nature.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item-wide reveal" data-delay="0">
+          <img src="images/lion.jpg" alt="Lion pride resting under an acacia tree" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-zoom">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-delay="100">
+          <img src="images/elephant.jpg" alt="Elephant herd at a watering hole" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-zoom">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-delay="200">
+          <img src="images/leopard.jpg" alt="Leopard in a tree at dusk" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-zoom">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-delay="100">
+          <img src="images/wildebeest.jpg" alt="Wildebeest crossing the Mara River" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-zoom">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item-wide reveal" data-delay="200">
+          <img src="images/giraffe.jpg" alt="Giraffe silhouetted against an orange sunset" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-zoom">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-delay="300">
+          <img src="images/cheetah.jpg" alt="Cheetah sprinting across the plains" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-zoom">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item-tall reveal" data-delay="400">
+          <img src="images/rhino.jpg" alt="Rhino mother and calf" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-zoom">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-label="Image lightbox" aria-hidden="true">
+      <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+      <button class="lightbox-prev" aria-label="Previous image">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="lightbox-next" aria-label="Next image">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+      <div class="lightbox-content">
+        <img id="lightboxImg" src="" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- Conservation Section -->
+  <section class="section conservation-section" id="conservation" aria-label="Conservation">
+    <div class="conservation-bg">
+      <img src="images/wildebeest.jpg" alt="" aria-hidden="true" loading="lazy">
+    </div>
+    <div class="conservation-overlay"></div>
+    <div class="container">
+      <div class="conservation-content reveal">
+        <p class="section-tag section-tag-light">Protecting the Future</p>
+        <h2 class="section-title section-title-light">Wildlife Conservation</h2>
+        <p class="section-desc-light">Every species lost is a thread pulled from the web of life. Our conservation efforts span across protected areas, community programs, and scientific research to safeguard Africa's irreplaceable wildlife heritage for generations to come.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card reveal" data-delay="0">
+          <div class="stat-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22c-4.97 0-9-2.03-9-9V4c0-1.1.9-2 2-2h2c1.1 0 2 .9 2 2v2h2V4c0-1.1.9-2 2-2h2c1.1 0 2 .9 2 2v9c0 6.97-4.03 9-9 9z"/></svg>
+          </div>
+          <div class="stat-number" data-target="847">0</div>
+          <div class="stat-label">Protected Species</div>
+        </div>
+        <div class="stat-card reveal" data-delay="150">
+          <div class="stat-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="stat-number" data-target="156">0</div>
+          <div class="stat-label">National Parks</div>
+        </div>
+        <div class="stat-card reveal" data-delay="300">
+          <div class="stat-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="stat-number" data-target="312">0</div>
+          <div class="stat-label">Conservation Projects</div>
+        </div>
+        <div class="stat-card reveal" data-delay="450">
+          <div class="stat-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="stat-number" data-target="94">0</div>
+          <div class="stat-label">Community Programs</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Safari Experiences -->
+  <section class="section safari-section" id="safari" aria-label="Safari Experiences">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Adventures Await</p>
+        <h2 class="section-title">Safari Experiences</h2>
+        <p class="section-desc">Immerse yourself in the wild with our curated safari experiences, each designed to bring you closer to Africa's untamed beauty.</p>
+      </div>
+      <div class="safari-grid">
+
+        <article class="safari-card reveal" data-delay="0">
+          <div class="safari-card-img">
+            <img src="images/wildebeest.jpg" alt="Walking safari through African bush" loading="lazy">
+            <div class="safari-badge">Popular</div>
+          </div>
+          <div class="safari-card-body">
+            <h3>Walking Safari</h3>
+            <p>Experience the bush on foot with expert guides. Feel the earth beneath your feet and track wildlife up close.</p>
+            <div class="safari-meta">
+              <span class="safari-duration">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                3-5 Days
+              </span>
+              <a href="#contact" class="card-link">Learn More <span>&rarr;</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="safari-card reveal" data-delay="100">
+          <div class="safari-card-img">
+            <img src="images/giraffe.jpg" alt="Game drive safari vehicle at sunset" loading="lazy">
+          </div>
+          <div class="safari-card-body">
+            <h3>Game Drive</h3>
+            <p>Traverse vast landscapes in custom 4x4 vehicles, tracking the Big Five and witnessing predator-prey interactions.</p>
+            <div class="safari-meta">
+              <span class="safari-duration">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                1-7 Days
+              </span>
+              <a href="#contact" class="card-link">Learn More <span>&rarr;</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="safari-card reveal" data-delay="200">
+          <div class="safari-card-img">
+            <img src="images/cheetah.jpg" alt="Bird watching in African wetlands" loading="lazy">
+            <div class="safari-badge safari-badge-accent">New</div>
+          </div>
+          <div class="safari-card-body">
+            <h3>Bird Watching</h3>
+            <p>Africa hosts over 2,600 bird species. Discover vibrant bee-eaters, majestic fish eagles, and tiny sunbirds.</p>
+            <div class="safari-meta">
+              <span class="safari-duration">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                2-4 Days
+              </span>
+              <a href="#contact" class="card-link">Learn More <span>&rarr;</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="safari-card reveal" data-delay="300">
+          <div class="safari-card-img">
+            <img src="images/lion.jpg" alt="Photography safari capturing wildlife" loading="lazy">
+          </div>
+          <div class="safari-card-body">
+            <h3>Photography Safari</h3>
+            <p>Join professional photographers on dedicated shoots. Capture stunning wildlife portraits and golden-hour landscapes.</p>
+            <div class="safari-meta">
+              <span class="safari-duration">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                3-7 Days
+              </span>
+              <a href="#contact" class="card-link">Learn More <span>&rarr;</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="safari-card reveal" data-delay="400">
+          <div class="safari-card-img">
+            <img src="images/luxury-lodge.jpg" alt="Luxury safari lodge overlooking watering hole" loading="lazy">
+            <div class="safari-badge">Premium</div>
+          </div>
+          <div class="safari-card-body">
+            <h3>Luxury Safari</h3>
+            <p>Five-star lodges, private game reserves, gourmet dining, and exclusive encounters with Africa's most iconic wildlife.</p>
+            <div class="safari-meta">
+              <span class="safari-duration">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                5-14 Days
+              </span>
+              <a href="#contact" class="card-link">Learn More <span>&rarr;</span></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials-section" aria-label="Testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Voices from the Wild</p>
+        <h2 class="section-title">What Our Visitors Say</h2>
+      </div>
+      <div class="testimonials-slider" id="testimonialsSlider">
+        <div class="testimonials-track">
+          <div class="testimonial-card">
+            <div class="testimonial-quote">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="#C66A2B" opacity="0.3"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1zM15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+            </div>
+            <p class="testimonial-text">An absolutely transformative experience. Watching a lion pride at dawn, just metres away, changed my entire perspective on wildlife. The guides were exceptional.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">
+                <img src="images/portrait-james.jpg" alt="Portrait of James Mitchell" loading="lazy">
+              </div>
+              <div>
+                <h4>James Mitchell</h4>
+                <p>United Kingdom</p>
+                <div class="testimonial-rating" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-quote">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="#C66A2B" opacity="0.3"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1zM15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+            </div>
+            <p class="testimonial-text">The Great Migration was a spectacle beyond words. Thousands of wildebeest crossing the Mara River while crocodiles waited below. Nature at its most raw and real.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">
+                <img src="images/portrait-sarah.jpg" alt="Portrait of Sarah Andersson" loading="lazy">
+              </div>
+              <div>
+                <h4>Sarah Andersson</h4>
+                <p>Sweden</p>
+                <div class="testimonial-rating" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-quote">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="#C66A2B" opacity="0.3"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1zM15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+            </div>
+            <p class="testimonial-text">Spending time with a gorilla family in Rwanda was the most humbling experience of my life. These gentle giants share 98% of our DNA, and you feel that connection deeply.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">
+                <img src="images/portrait-david.jpg" alt="Portrait of David Chen" loading="lazy">
+              </div>
+              <div>
+                <h4>David Chen</h4>
+                <p>United States</p>
+                <div class="testimonial-rating" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-quote">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="#C66A2B" opacity="0.3"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1zM15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+            </div>
+            <p class="testimonial-text">From the luxury lodge to the sundowner drinks overlooking the waterhole, every detail was perfect. This wasn't just a safari; it was a life-changing immersion into the wild.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">
+                <img src="images/portrait-maria.jpg" alt="Portrait of Maria Santos" loading="lazy">
+              </div>
+              <div>
+                <h4>Maria Santos</h4>
+                <p>Brazil</p>
+                <div class="testimonial-rating" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials-nav">
+          <button class="testimonial-btn testimonial-prev" aria-label="Previous testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="testimonial-dots" id="testimonialDots"></div>
+          <button class="testimonial-btn testimonial-next" aria-label="Next testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Wildlife Stories -->
+  <section class="section stories-section" aria-label="Wildlife Stories">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">From the Field</p>
+        <h2 class="section-title">Latest Wildlife Stories</h2>
+        <p class="section-desc">Stay informed with the latest stories from the field, conservation breakthroughs, and wildlife discoveries.</p>
+      </div>
+      <div class="stories-grid">
+
+        <article class="story-card reveal" data-delay="0">
+          <div class="story-card-img">
+            <img src="images/lion.jpg" alt="Lion population recovery in Zambia" loading="lazy">
+            <div class="story-date">
+              <span class="story-day">15</span>
+              <span class="story-month">Mar</span>
+            </div>
+          </div>
+          <div class="story-card-body">
+            <h3>Lion Populations Show Promising Recovery in Zambia's Luangwa Valley</h3>
+            <p>After decades of decline, conservation efforts are bearing fruit as lion numbers increase for the third consecutive year.</p>
+            <a href="#" class="card-link">Read More <span>&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="story-card reveal" data-delay="150">
+          <div class="story-card-img">
+            <img src="images/elephant.jpg" alt="Elephant corridor restoration project" loading="lazy">
+            <div class="story-date">
+              <span class="story-day">08</span>
+              <span class="story-month">Mar</span>
+            </div>
+          </div>
+          <div class="story-card-body">
+            <h3>New Elephant Corridor Connects Two Major National Parks in Kenya</h3>
+            <p>A landmark corridor project restores ancient migration routes, allowing elephants to safely traverse between protected areas.</p>
+            <a href="#" class="card-link">Read More <span>&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="story-card reveal" data-delay="300">
+          <div class="story-card-img">
+            <img src="images/leopard.jpg" alt="Anti-poaching technology deployment" loading="lazy">
+            <div class="story-date">
+              <span class="story-day">02</span>
+              <span class="story-month">Mar</span>
+            </div>
+          </div>
+          <div class="story-card-body">
+            <h3>AI-Powered Conservation: How Technology is Transforming Anti-Poaching</h3>
+            <p>Machine learning algorithms are helping rangers predict and prevent poaching incidents before they occur.</p>
+            <a href="#" class="card-link">Read More <span>&rarr;</span></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact-section" id="contact" aria-label="Contact Us">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Get in Touch</p>
+        <h2 class="section-title">Plan Your Adventure</h2>
+        <p class="section-desc">Ready to experience the wild? Reach out to our team of safari specialists to craft your perfect African adventure.</p>
+      </div>
+      <div class="contact-grid">
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required aria-required="true">
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required aria-required="true">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject" required aria-required="true">
+              <option value="" disabled selected>Select a subject</option>
+              <option value="safari">Safari Booking</option>
+              <option value="conservation">Conservation Inquiry</option>
+              <option value="photography">Photography Safari</option>
+              <option value="luxury">Luxury Safari</option>
+              <option value="general">General Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Tell us about your dream safari..." required aria-required="true"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Send Message</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <div class="form-status" id="formStatus" role="alert" aria-live="polite"></div>
+        </form>
+        <div class="contact-info reveal" data-delay="200">
+          <div class="contact-map">
+            <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=36.5,-1.5,37.5,-0.5&layer=mapnik" title="Map showing our office location in Nairobi, Kenya" loading="lazy" aria-label="Interactive map"></iframe>
+          </div>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <h4>Our Location</h4>
+                <p>Nairobi, Kenya</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <h4>Phone</h4>
+                <p>+254 700 123 456</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <div>
+                <h4>Email</h4>
+                <p>info@wildearth.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leopard Feature Section -->
+  <section class="section leopard-section" aria-label="Leopard Feature">
+    <div class="leopard-bg" aria-hidden="true">
+      <img src="images/leopard.jpg" alt="" loading="lazy">
+    </div>
+    <div class="leopard-overlay"></div>
+    <div class="leopard-particles" aria-hidden="true">
+      <div class="dust-particle"></div>
+      <div class="dust-particle"></div>
+      <div class="dust-particle"></div>
+      <div class="dust-particle"></div>
+      <div class="dust-particle"></div>
+      <div class="dust-particle"></div>
+      <div class="dust-particle"></div>
+      <div class="dust-particle"></div>
+    </div>
+    <div class="container">
+      <div class="leopard-content reveal">
+        <p class="section-tag section-tag-light">The Phantom of the Bush</p>
+        <h2 class="section-title section-title-light">In the Shadow<br>of the Leopard</h2>
+        <p class="section-desc-light">Elusive and majestic, the leopard moves like a whisper through the African bush. Master of stealth and survival, this iconic predator embodies the raw, untamed spirit of the wild. Every encounter is a privilege — a fleeting moment with nature's most graceful ghost.</p>
+        <div class="leopard-stats">
+          <div class="leopard-stat reveal" data-delay="100">
+            <span class="leopard-stat-number">9</span>
+            <span class="leopard-stat-label">Subspecies Worldwide</span>
+          </div>
+          <div class="leopard-stat reveal" data-delay="200">
+            <span class="leopard-stat-number">58</span>
+            <span class="leopard-stat-label">km/h Top Speed</span>
+          </div>
+          <div class="leopard-stat reveal" data-delay="300">
+            <span class="leopard-stat-number">3x</span>
+            <span class="leopard-stat-label">Stronger Than a Lion</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Atmospheric Animations (CSS only - no videos) -->
+  <div class="atmosphere-container" aria-hidden="true">
+    <div class="floating-leaf leaf-1"></div>
+    <div class="floating-leaf leaf-2"></div>
+    <div class="floating-leaf leaf-3"></div>
+    <div class="floating-leaf leaf-4"></div>
+    <div class="floating-leaf leaf-5"></div>
+    <div class="bird-silhouette bird-1">
+      <svg viewBox="0 0 40 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M0 10 Q10 0 20 10 Q30 0 40 10"/></svg>
+    </div>
+    <div class="bird-silhouette bird-2">
+      <svg viewBox="0 0 40 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M0 10 Q10 0 20 10 Q30 0 40 10"/></svg>
+    </div>
+    <div class="bird-silhouette bird-3">
+      <svg viewBox="0 0 40 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M0 10 Q10 0 20 10 Q30 0 40 10"/></svg>
+    </div>
+    <div class="slow-cloud cloud-1"></div>
+    <div class="slow-cloud cloud-2"></div>
+    <div class="light-ray ray-1"></div>
+    <div class="light-ray ray-2"></div>
+    <div class="light-ray ray-3"></div>
+    <div class="grass-blade grass-1" aria-hidden="true"></div>
+    <div class="grass-blade grass-2" aria-hidden="true"></div>
+    <div class="grass-blade grass-3" aria-hidden="true"></div>
+    <div class="grass-blade grass-4" aria-hidden="true"></div>
+    <div class="grass-blade grass-5" aria-hidden="true"></div>
+    <div class="grass-blade grass-6" aria-hidden="true"></div>
+    <div class="grass-blade grass-7" aria-hidden="true"></div>
+    <div class="grass-blade grass-8" aria-hidden="true"></div>
+    <div class="grass-blade grass-9" aria-hidden="true"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="#home" class="footer-logo" aria-label="Wild Earth Home">
+            <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M16 2C9 2 4 8 4 14c0 4 2 7 5 9l1 1c2 1 4 2 6 6 2-4 4-5 6-6l1-1c3-2 5-5 5-9 0-6-5-12-12-12z" fill="#C66A2B"/>
+              <circle cx="12" cy="12" r="2" fill="#FFFFFF"/>
+              <circle cx="20" cy="12" r="2" fill="#FFFFFF"/>
+            </svg>
+            <span>Wild Earth</span>
+          </a>
+          <p>Dedicated to showcasing the beauty of African wildlife and inspiring conservation through immersive experiences and education.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#1E3A2F"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#wildlife">Wildlife</a></li>
+            <li><a href="#ecosystems">Ecosystems</a></li>
+            <li><a href="#conservation">Conservation</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Wildlife</h4>
+          <ul>
+            <li><a href="#wildlife">Lions</a></li>
+            <li><a href="#wildlife">Elephants</a></li>
+            <li><a href="#wildlife">Leopards</a></li>
+            <li><a href="#wildlife">Rhinoceros</a></li>
+            <li><a href="#wildlife">Giraffes</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay Connected</h4>
+          <p>Subscribe to our newsletter for the latest wildlife stories, conservation updates, and safari offers.</p>
+          <form class="newsletter-form" id="newsletterForm" aria-label="Newsletter signup">
+            <input type="email" placeholder="Your email address" aria-label="Email for newsletter" required>
+            <button type="submit" class="btn btn-primary" aria-label="Subscribe to newsletter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Wild Earth Conservation. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
